@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Zhiwei Jiang! 👋
 
-<!--
-**ZhiweiLab/ZhiweiLab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate student majoring in **Information and Computing Science**, with an interest in exploring the intersection of **Artificial Intelligence, Mathematics, and Technology**.
 
-Here are some ideas to get you started:
+I'm curious about how intelligent technologies can solve real-world problems, and I enjoy learning new concepts, exploring technical ideas, and turning them into practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 Interests
+
+- Artificial Intelligence & Machine Learning
+- Intelligent Systems & Multi-Agent Systems
+- Algorithms and Mathematical Modeling
+- Data-Driven Applications
+
+### 🛠️ Technologies
+
+- **Languages:** JavaScript, HTML, CSS
+- **Libraries & Tools:** 3Dmol.js, Git, GitHub
+
+### 🚀 Featured Projects
+
+**3D Molecular Visualization Tool**  
+An interactive web-based molecular visualization application built with JavaScript and 3Dmol.js, featuring molecular structure rendering, distance measurement, and ligand analysis.
+
+*More projects and explorations coming soon.*
+
+### 🌱 Currently
+
+- Exploring the applications of AI in real-world scenarios.
+- Building practical projects and strengthening my technical skills.
+- Learning continuously and staying curious.
+
+---
+
+*Curious mind, continuous learner.*
